@@ -5,7 +5,7 @@ import team from "../assets/image/team.jpg";
 import { Quote } from "lucide-react";
 import TeamCard from "../components/reusable/teamcard";
 import arinola from "../assets/image/addo.jpg";
-import ayokunnu from "../assets/image/ayokunnu.jpeg";
+import { teamMembers } from "../team/team-content";
 import cheta from "../assets/image/cheta.jpg";
 
 export default function About() {
@@ -80,21 +80,18 @@ export default function About() {
           forward-thinking public policies across the African continent.
         </h2>
       </div>
-      <section className="md:py-12 md:px-16 py-6 px-8">
+      <section id="our-team" className="md:py-12 md:px-16 py-6 px-8 scroll-mt-8">
         <h2 className="text-xl font-semibold mb-10">Our Team</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-          <TeamCard
-            name="Ayokunnu Ojeniyi"
-            title="Founder, FPDI"
-            bio="Ayokunnu Ojeniyi is a public policy expert, entrepreneur, and nation-builder with over a decade of experience driving systems-level reform across Nigeria’s public and private sectors."
-            imgSrc={ayokunnu}
-          />
-          <TeamCard
-            name="Arinola Addo Daniel"
-            title="Executive Director, FPDI"
-            bio="Arinola is a Strategy & Operations professional and Public Policy Advocate, with experience spanning technology, consulting, governance, and youth development. He has led initiatives focused on policy reform, digital empowerment, leadership development, and ecosystem growth across Africa."
-            imgSrc={arinola}
-          />
+          {teamMembers.map((member) => (
+            <TeamCard
+              key={member.slug}
+              name={member.name}
+              title={member.title}
+              imgSrc={member.image}
+              href={`/team/${member.slug}`}
+            />
+          ))}
           {/* <TeamCard
             name="Chimchetaram Chuka-Okoli"
             title="Director of Communications"
