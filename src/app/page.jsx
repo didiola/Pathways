@@ -7,6 +7,10 @@ import arise from "./assets/image/arisetv.png";
 import businessDay from "./assets/image/businessday.png";
 import thisDay from "./assets/image/thisday.png";
 import nta from "./assets/image/nta.png";
+import timesReporters from "./assets/image/timesreporters.png";
+import guardian from "./assets/image/guardian.png";
+import independent from "./assets/image/independent.png";
+import NewsMarquee from "./components/Homepage/news-marquee";
 import hands from "./assets/image/foundercam.jpeg";
 import director from "./assets/image/director.jpg";
 import panel from "./assets/image/panel.jpg";
@@ -61,6 +65,9 @@ const newsLogos = [
   { src: businessDay, alt: "Business Day" },
   { src: thisDay, alt: "This Day" },
   { src: nta, alt: "NTA" },
+  { src: timesReporters, alt: "Times Reporters" },
+  { src: guardian, alt: "The Guardian" },
+  { src: independent, alt: "Independent" },
 ];
 
 const gallerySlides = [
@@ -256,20 +263,7 @@ export default function Home() {
         <h2 className="text-center text-base font-bold md:text-5xl">
           FPDI in the news
         </h2>
-        <div className="mx-auto mt-8 grid max-w-7xl gap-4 sm:grid-cols-2 md:mt-20 md:gap-10 lg:grid-cols-4">
-          {newsLogos.map((logo) => (
-            <div
-              key={logo.alt}
-              className="flex h-16 items-center justify-center rounded-lg border border-[#d9d1c2] bg-[#fff9ed] px-8 md:h-36 md:rounded-2xl md:px-10"
-            >
-              <Image
-                src={logo.src}
-                alt={logo.alt}
-                className="max-h-10 w-auto object-contain md:max-h-20"
-              />
-            </div>
-          ))}
-        </div>
+        <NewsMarquee logos={newsLogos} />
       </section>
 
       <section className="relative overflow-hidden bg-white px-4 py-12 md:px-6 md:py-32">
