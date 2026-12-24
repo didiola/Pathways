@@ -6,7 +6,7 @@ import publicationHero from "../../assets/image/fdiphoto.png";
 export const publications = [
   {
     slug: "tpc-2026",
-    title: "TPC 2026",
+    title: "IWD 2026",
     image: tpcart,
     heroImage: publicationHero,
     href: "/works/publications/tpc-2026",
