@@ -10,7 +10,7 @@ export default function PublicationDetail({ slug }) {
 
   return (
     <PublicationPreview
-      title={publication.title}
+      title={publication.articleTitle ?? publication.title}
       image={publication.heroImage ?? publication.image}
     >
       {(publication.article ?? publication.paragraphs.map((text) => ({ type: "paragraph", text }))).map((block) => {
