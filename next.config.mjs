@@ -3,6 +3,11 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: "/works/publications/tpc-2026",
+        destination: "/works/publications/iwd-2026",
+        permanent: true,
+      },
+      {
         source: "/conference",
         destination: "https://conference.futurepathways.ng",
         permanent: true,

@@ -5,11 +5,11 @@ import publicationHero from "../../assets/image/fdiphoto.png";
 
 export const publications = [
   {
-    slug: "tpc-2026",
+    slug: "iwd-2026",
     title: "IWD 2026",
     image: tpcart,
     heroImage: publicationHero,
-    href: "/works/publications/tpc-2026",
+    href: "/works/publications/iwd-2026",
     article: [
       {
         type: "paragraph",
